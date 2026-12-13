@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Project 59 — Parth's 10KM</title>
+<title>Project 59 — Parth's 10K</title>
 <meta name="claude:search" content="A personal 10K race training companion page. Shows today's session with a countdown to two February races, a library of gym and run workouts with hand-drawn exercise illustrations, a 10-week training calendar, a gym basics guide for beginners, a vegetarian Ayurveda-leaning fuelling plan, a mental training page and race-day pacing tables. Dark, mobile-first, like a coach's notebook.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Patrick+Hand&display=swap" rel="stylesheet">
@@ -69,6 +69,7 @@ p{margin:.3em 0 .8em}a{color:var(--acc2)}
 .pick input{background:var(--surf2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:5px 10px;font:inherit;font-size:.82rem;color-scheme:dark}
 .tday{margin-top:12px}.tday details{background:var(--surf2);border-radius:14px;padding:10px 12px;margin-top:10px}.tday summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:center}.tday summary svg{width:110px;height:48px;flex:none;background:#101216;border-radius:8px}.tday summary .t{font-weight:700}.tday summary .d{color:var(--mut);font-size:.88rem}.tday summary::after{content:"▾";margin-left:auto;color:var(--acc)}.tday details[open] summary::after{content:"▴"}
 .tday .ex{background:#14171c}
+.done{background:#13332a;border:1px solid #1f5c45;border-radius:14px;padding:12px;margin-top:12px}.done .dh{font-weight:800;color:var(--acc2);margin-bottom:6px}.done .dr{display:flex;justify-content:space-between;font-size:.88rem;padding:3px 0;border-bottom:1px dashed #1f5c45}.done .dr b{color:var(--txt);font-variant-numeric:tabular-nums}
 </style>
 <section class="page" id="p-today">
   <div class="top"><div class="brand">Project 59</div><div class="small mut" id="todayDate"></div></div>
@@ -470,6 +471,28 @@ climber:{A:{h:[96,46],s:[86,50],p:[52,58],l1:[[62,72],[70,80]],l2:[[32,68],[14,8
 superman:{A:{h:[14,84],s:[24,84],p:[54,84],l1:[[72,84],[92,84]],l2:[[72,86],[92,86]],r1:[[16,84],[4,84]]},B:{h:[14,70],s:[24,74],p:[54,80],l1:[[72,74],[92,68]],l2:[[72,76],[92,70]],r1:[[14,68],[2,62]]},eq:FLOOR},
 roller:{A:{h:[18,52],s:[24,60],p:[48,74],l1:[[66,70],[86,72]],l2:[[68,72],[88,74]],r1:[[14,72],[8,86]]},B:null,eq:`<circle class="eq" cx="74" cy="82" r="7"/>`+FLOOR},
 legswing:{A:M(STAND,{l1:[[42,60],[30,50]],r1:[[40,34],[24,30]],r2:[[62,40],[64,54]]}),B:M(STAND,{l1:[[68,62],[80,60]],r1:[[40,34],[24,30]],r2:[[62,40],[64,54]]}),eq:`<line class="eq" x1="20" y1="10" x2="20" y2="90"/>`+FLOOR,lab:["forward","back"]},
+legext:{A:{h:[30,22],s:[32,34],p:[36,60],l1:[[62,60],[62,86]],l2:[[64,62],[64,88]],r1:[[40,46],[50,56]]},B:{h:[30,22],s:[32,34],p:[36,60],l1:[[62,60],[90,58]],l2:[[64,62],[92,60]],r1:[[40,46],[50,56]]},
+  eq:`<polyline class="eq" points="18,62 60,62"/><polyline class="eq" points="22,62 22,26"/><polyline class="eq" points="16,62 16,90"/>`,eqA:`<circle class="eq" cx="64" cy="88" r="4"/>`,eqB:`<circle class="eq" cx="92" cy="60" r="4"/>`},
+abductor:{A:{h:[55,20],s:[55,32],p:[55,58],l1:[[50,76],[48,90]],l2:[[60,76],[62,90]],r1:[[44,46],[42,58]],r2:[[66,46],[68,58]]},B:{h:[55,20],s:[55,32],p:[55,58],l1:[[36,74],[30,90]],l2:[[74,74],[80,90]],r1:[[44,46],[42,58]],r2:[[66,46],[68,58]]},
+  eq:`<polyline class="eq" points="36,60 74,60"/>`,eqA:`<rect class="eq" x="42" y="72" width="6" height="8"/><rect class="eq" x="62" y="72" width="6" height="8"/>`,eqB:`<rect class="eq" x="28" y="70" width="6" height="8"/><rect class="eq" x="76" y="70" width="6" height="8"/>`,lab:["together","apart"]},
+abcrunch:{A:{h:[40,22],s:[42,34],p:[44,62],l1:[[62,64],[62,88]],l2:[[64,66],[64,90]],r1:[[50,30],[56,22]],r2:[[52,32],[58,24]]},B:{h:[54,40],s:[50,46],p:[44,62],l1:[[62,64],[62,88]],l2:[[64,66],[64,90]],r1:[[58,42],[62,34]],r2:[[60,44],[64,36]]},
+  eq:`<polyline class="eq" points="30,66 60,66"/><polyline class="eq" points="32,66 32,30"/><polyline class="eq" points="26,66 26,90"/>`,eqA:`<line class="eq" x1="56" y1="22" x2="66" y2="18"/>`,eqB:`<line class="eq" x1="62" y1="34" x2="72" y2="30"/>`},
+russiantwist:{A:{h:[48,36],s:[50,46],p:[56,74],l1:[[72,64],[86,70]],l2:[[74,66],[88,72]],r1:[[36,54],[28,62]],r2:[[38,56],[30,64]]},B:{h:[48,36],s:[50,46],p:[56,74],l1:[[72,64],[86,70]],l2:[[74,66],[88,72]],r1:[[64,52],[76,58]],r2:[[66,54],[78,60]]},eq:FLOOR,eqA:`<circle class="eq" cx="26" cy="64" r="5"/>`,eqB:`<circle class="eq" cx="80" cy="60" r="5"/>`,lab:["left","right"]},
+legraise:{A:{h:[14,84],s:[24,82],p:[54,84],l1:[[72,84],[92,84]],l2:[[72,86],[92,86]],r1:[[34,86],[44,88]]},B:{h:[14,84],s:[24,82],p:[54,84],l1:[[58,62],[60,40]],l2:[[60,64],[62,42]],r1:[[34,86],[44,88]]},eq:FLOOR},
+bicycle:{A:{h:[16,76],s:[26,76],p:[54,80],l1:[[62,60],[50,56]],l2:[[72,76],[94,70]],r1:[[14,64],[22,70]]},B:{h:[16,76],s:[26,76],p:[54,80],l1:[[72,76],[94,70]],l2:[[62,60],[50,56]],r1:[[14,64],[22,70]]},eq:FLOOR},
+crunch:{A:{h:[14,82],s:[24,80],p:[54,82],l1:[[68,62],[78,88]],l2:[[70,64],[80,90]],r1:[[12,70],[18,78]]},B:{h:[20,64],s:[30,70],p:[54,82],l1:[[68,62],[78,88]],l2:[[70,64],[80,90]],r1:[[18,54],[24,62]]},eq:FLOOR},
+dbrow:{A:{h:[82,34],s:[72,40],p:[46,50],l1:[[44,70],[42,88]],l2:[[50,70],[52,88]],r1:[[84,56],[90,70]],r2:[[66,58],[64,76]]},B:{h:[82,34],s:[72,40],p:[46,50],l1:[[44,70],[42,88]],l2:[[50,70],[52,88]],r1:[[84,56],[90,70]],r2:[[62,46],[64,56]]},
+  eq:`<line class="eq" x1="74" y1="70" x2="104" y2="70" stroke-width="4"/><line class="eq" x1="100" y1="70" x2="100" y2="90"/>`+FLOOR,eqA:DB(64,78),eqB:DB(64,58)},
+reardelt:{A:{h:[82,36],s:[72,42],p:[48,54],l1:[[46,72],[44,88]],l2:[[52,72],[54,88]],r1:[[70,58],[68,72]],r2:[[72,60],[70,74]]},B:{h:[82,36],s:[72,42],p:[48,54],l1:[[46,72],[44,88]],l2:[[52,72],[54,88]],r1:[[84,52],[98,44]],r2:[[58,46],[46,38]]},eq:FLOOR,eqA:DB(68,74)+DB(70,76),eqB:DB(98,42)+DB(46,36)},
+cablecurl:{A:M(STAND,{r1:[[48,42],[50,58]],r2:[[62,42],[60,58]]}),B:M(STAND,{r1:[[48,42],[50,30]],r2:[[62,42],[60,30]]}),eq:FLOOR,eqA:`<line class="eq" x1="55" y1="100" x2="55" y2="58"/><line class="eq" x1="44" y1="58" x2="66" y2="58" stroke-width="4"/>`,eqB:`<line class="eq" x1="55" y1="100" x2="55" y2="30"/><line class="eq" x1="44" y1="30" x2="66" y2="30" stroke-width="4"/>`},
+inclinepress:{A:{h:[26,32],s:[36,42],p:[56,66],l1:[[72,68],[80,88]],l2:[[74,70],[82,90]],r1:[[44,30],[52,20]],r2:[[46,32],[54,22]]},B:{h:[26,32],s:[36,42],p:[56,66],l1:[[72,68],[80,88]],l2:[[74,70],[82,90]],r1:[[50,24],[60,10]],r2:[[52,26],[62,12]]},
+  eq:`<line class="eq" x1="18" y1="48" x2="58" y2="70" stroke-width="4"/><line class="eq" x1="58" y1="70" x2="90" y2="70" stroke-width="4"/><line class="eq" x1="40" y1="70" x2="40" y2="90"/>`,eqA:DB(53,19),eqB:DB(61,9)},
+pecfly:{A:{h:[55,18],s:[55,30],p:[55,58],l1:[[50,76],[48,90]],l2:[[60,76],[62,90]],r1:[[36,34],[22,30]],r2:[[74,34],[88,30]]},B:{h:[55,18],s:[55,30],p:[55,58],l1:[[50,76],[48,90]],l2:[[60,76],[62,90]],r1:[[44,34],[52,22]],r2:[[66,34],[58,22]]},
+  eq:`<polyline class="eq" points="36,60 74,60"/>`,eqA:`<line class="eq" x1="22" y1="22" x2="22" y2="38"/><line class="eq" x1="88" y1="22" x2="88" y2="38"/>`,eqB:`<line class="eq" x1="52" y1="14" x2="52" y2="30"/><line class="eq" x1="58" y1="14" x2="58" y2="30"/>`,lab:["open","squeeze"]},
+frontraise:{A:M(STAND,{r1:[[48,40],[48,54]],r2:[[62,40],[62,54]]}),B:M(STAND,{r1:[[68,32],[84,28]],r2:[[66,34],[82,30]]}),eq:FLOOR,eqA:DB(48,56)+DB(62,56),eqB:DB(84,28)},
+overheadext:{A:M(STAND,{r1:[[60,14],[48,22]],r2:[[62,16],[50,24]]}),B:M(STAND,{r1:[[60,14],[62,2]],r2:[[62,16],[64,4]]}),eq:FLOOR,eqA:DB(46,22),eqB:DB(63,2)},
+bulgarian:{A:{h:[48,18],s:[48,30],p:[46,56],l1:[[62,62],[62,88]],l2:[[34,68],[20,62]],r1:[[42,44],[40,58]],r2:[[54,44],[56,58]]},B:{h:[50,30],s:[49,42],p:[44,66],l1:[[66,68],[62,88]],l2:[[32,80],[20,62]],r1:[[42,56],[40,70]],r2:[[54,56],[56,70]]},
+  eq:`<rect class="eq" x="6" y="62" width="18" height="5"/><line class="eq" x1="10" y1="67" x2="10" y2="90"/>`+FLOOR},
 meditate:{A:{h:[55,30],s:[55,42],p:[55,66],l1:[[36,74],[62,80]],l2:[[74,74],[48,80]],r1:[[42,58],[36,72]],r2:[[68,58],[74,72]]},B:null,eq:FLOOR},
 };
 function svg(id){const d=ILL[id]||ILL.airsquat;const g=(p,eq,x)=>`<g transform="translate(${x},0)">${d.eq||""}${eq||""}${fig(p)}</g>`;
@@ -576,28 +599,78 @@ roller:X("Foam roll / tennis ball","Foam roller (or a water bottle / tennis ball
 legswing:X("Leg swings","Hold the treadmill rail or a wall","legswing","15 each direction, each leg","Hip mobility (warm-up)",
  ["Hold the rail with one hand. Stand on the leg nearest the rail.","Swing the outside leg forward and back, loose and relaxed, a little higher each swing.","Then turn to face the rail and swing the leg side to side across your body.","15 each way, each leg. Don't force range."],
  "Hips loosening up. Nothing should strain.","Forcing the height with a stiff leg."),
+legext:X("Leg extension","Leg extension machine — sit, pad on the front of the ankles","legext","3 × 12","Quads",
+ ["Adjust so the knee lines up with the machine's pivot and the pad rests on your lower shins.","Extend the legs until straight, in a 1-second lift. Toes pointing up.","Squeeze the thighs at the top for one second.","Lower slowly over 2–3 seconds. Don't let the stack slam."],
+ "Front of the thighs, especially just above the knee.","Kicking the weight up fast and dropping it."),
+lyinglegcurl:X("Lying leg curl","Lying leg curl machine — face down, pad on the back of the ankles","legcurl","3 × 12","Hamstrings",
+ ["Lie face down, hips pressed into the pad, knees just off the edge. Pad on the back of the lower legs.","Curl the heels toward your bum in one smooth second.","Squeeze at the top; your hips must stay DOWN on the bench.","Return slowly over 2–3 seconds."],
+ "Back of the thighs.","Hips lifting off the bench to cheat the weight up."),
+abductor:X("Hip abductor","Hip abductor machine — sit, pads on the OUTSIDE of the knees","abductor","3 × 15","Outer glutes · hip stability",
+ ["Sit tall, pads against the outside of the knees, hands on the handles.","Push the legs apart as wide as you can in 1 second.","Pause for one second at the widest point and squeeze the outer hips.","Return slowly, and don't let the pads bang together."],
+ "The side of the glutes and the outer hip. This is the muscle that keeps your knee from collapsing inward with every stride.","Leaning far back to push more weight."),
+abcrunch:X("Ab crunch machine","Ab crunch machine — chest pad or handles, feet locked under the rollers","abcrunch","3 × 15","Abs",
+ ["Sit, feet under the rollers, hands on the handles (or chest against the pad).","Curl the ribs toward the hips — your spine rounds, like a shrimp. Exhale as you crunch.","Pause and squeeze for one second.","Return slowly; don't let the stack touch down between reps. Moderate weight."],
+ "The front of your abdomen. If you feel it in your neck or hip flexors, lighten the weight and round more.","Pulling with the arms and bending at the hips instead of rounding the spine."),
+russiantwist:X("Russian twist","Mat — a 4–6 kg plate or medicine ball in your hands","russiantwist","3 × 20 (10 each side)","Obliques · rotation",
+ ["Sit, knees bent, lean the torso back ~45° so your abs switch on. Heels on the floor (lift them for harder).","Hold the weight in front of your chest with both hands.","Rotate the whole torso to the right and touch the weight to the floor beside your hip; then to the left. That's one rep each side.","Move the shoulders, not just the arms. Steady breathing."],
+ "The sides of the waist, and the whole midsection holding the lean.","Swinging only the arms while the chest stays facing forward."),
+legraise:X("Lying leg raise","Mat — hands under the hips","legraise","3 × 12","Lower abs · hip flexors",
+ ["Lie on your back, hands under your bum for support, legs straight and together.","Lift both legs until they are vertical, in a 2-second lift. Lower back pressed into the mat.","Lower slowly over 3 seconds until the heels are 5 cm above the floor — don't let them touch.","Keep the lower back DOWN the whole time; bend the knees a little if it lifts."],
+ "The lower part of the abs, especially on the slow way down.","Arching the lower back off the floor."),
+bicycle:X("Bicycle crunch","Mat","bicycle","3 × 20 (10 each side)","Abs · obliques",
+ ["Lie on your back, hands lightly behind the ears, knees up.","Bring the right knee in while straightening the left leg, and twist so the LEFT elbow reaches toward the right knee.","Switch sides in a smooth pedalling rhythm — slow is better than fast.","Keep the shoulders off the floor the whole set."],
+ "The whole abdomen plus the sides of the waist.","Pulling on the neck with the hands, or pedalling so fast the twist disappears."),
+crunch:X("Crunches","Mat","crunch","3 × 20","Upper abs",
+ ["Lie on your back, knees bent, feet flat, fingertips at the temples.","Exhale and curl the shoulders off the floor — only about 15 cm. Lower back stays down.","Hold the top for one second, looking at the ceiling (not at your knees).","Lower slowly. Don't rest the head on the floor between reps."],
+ "The front of your abs. Small movement, big burn.","Pulling the neck forward with the hands; sitting all the way up."),
+dbrow:X("Single-arm dumbbell row","Flat bench + one dumbbell (10–14 kg)","dbrow","3 × 10 each arm","Lats · mid back",
+ ["Left hand and left knee on the bench, right foot on the floor, back flat and parallel to the floor. Dumbbell in the right hand hanging straight down.","Pull the dumbbell up to your hip, driving the elbow toward the ceiling, close to the body.","Squeeze the shoulder blade at the top for one second.","Lower slowly to a full stretch. Finish all reps, then switch."],
+ "The side of your back under the armpit and between the shoulder blades.","Twisting the torso open to heave the weight up."),
+reardelt:X("Rear delt fly","Light dumbbells (3–5 kg), bent over","reardelt","3 × 15","Rear shoulders · upper back",
+ ["Hinge forward at the hips until the torso is nearly parallel to the floor, slight knee bend, dumbbells hanging below the chest.","Raise both arms out to the sides, slight bend in the elbows, until they're level with the shoulders.","Squeeze the back of the shoulders for one second.","Lower slowly. Light weight, strict form."],
+ "The back of the shoulders.","Standing up during the set, or swinging."),
+cablecurl:X("Cable curl","Cable machine, pulley at the bottom, straight bar","cablecurl","2 × 12","Biceps",
+ ["Stand facing the machine, bar in hand, palms up, elbows glued to the sides.","Curl the bar up to shoulder height in 1 second.","Squeeze the biceps at the top.","Lower over 2–3 seconds; keep tension on the cable the whole way."],
+ "The front of the upper arms, constant tension.","Elbows drifting forward; leaning back."),
+inclinepress:X("Incline dumbbell press","Adjustable bench set to ~30–45°, dumbbells 8–12 kg","inclinepress","3 × 10","Upper chest · shoulders",
+ ["Sit back on the incline bench, feet flat, dumbbells at chest level, palms forward, elbows ~45° from the body.","Press both dumbbells up and slightly inward until the arms are nearly straight above the upper chest.","Exhale at the top. Don't bang the dumbbells together.","Lower slowly to chest level, stretch, repeat."],
+ "The upper part of the chest and the front of the shoulders.","Flaring the elbows straight out; arching the back off the bench."),
+pecfly:X("Pec fly machine","Pec deck / fly machine — handles at chest height","pecfly","2 × 12","Chest",
+ ["Adjust the seat so the handles are level with the middle of your chest. Slight bend in the elbows.","Bring the handles together in front of the chest in a wide arc, like hugging a tree.","Squeeze the chest for one second when the handles meet.","Open slowly until you feel a stretch across the chest — not beyond."],
+ "The middle of the chest, squeezing.","Going too wide at the stretch and straining the shoulders."),
+frontraise:X("Front raise","Light dumbbells (3–5 kg)","frontraise","2 × 12","Front shoulders",
+ ["Stand tall, dumbbells resting against the front of the thighs, palms facing you or each other.","Raise both arms straight in front to shoulder height — slight elbow bend, no swing.","Pause briefly at the top.","Lower slowly over 2 seconds."],
+ "The front of the shoulders.","Rocking the torso back to swing the weight up."),
+overheadext:X("Overhead triceps extension","One dumbbell (8–12 kg) held with both hands","overheadext","2 × 12","Triceps",
+ ["Hold one dumbbell overhead with both hands cupped under the top plate, elbows pointing forward and close to the head.","Bend the elbows and lower the dumbbell behind your head until the forearms touch the biceps.","Keep the upper arms still — only the forearms move.","Extend back up and squeeze the back of the arms."],
+ "The back of the upper arms, with a stretch at the bottom.","Elbows flaring out wide; arching the lower back."),
+bulgarian:X("Bulgarian split squat","Bench behind you — rear foot on the bench, bodyweight or light dumbbells","bulgarian","3 × 8 each leg","Quads · glutes · balance",
+ ["Stand about one big step in front of a bench. Put the top of your right foot on the bench behind you.","Lower straight down until the front thigh is parallel to the floor. Front shin stays vertical.","Push through the front heel to stand. Torso tall the whole time.","All reps on one leg, then switch. This is the hardest single-leg exercise you'll do — and the most valuable."],
+ "The front thigh and glute, hard. Expect the balance to wobble at first.","Front knee shooting forward past the toes; leaning the torso forward."),
 };
 
 /* ===== SESSIONS ===== */
 const S={
-legs:{title:"Legs & Core",emoji:"🦵",sub:"Strength day · 35–40 min · after your run",why:"Strong glutes, quads and calves are what keep your stride long at km 8 when everyone else shortens up. Core keeps the hips from collapsing. This is the session that converts gym time into race time.",
-  warm:"Run first (see today's run). Then 15 leg swings each way.",ex:["goblet","legpress","lunge","rdl","legcurl","calf","hipthrust","plank","deadbug","kneeraise"],cool:"5 min walk, hip-flexor and calf stretch 30 s each."},
-pull:{title:"Pull (Back & Arms)",emoji:"🪢",sub:"Light upper body · 20 min · after intervals",why:"Posture and arm drive. A strong back keeps you upright when you're tired, and your arms set the rhythm of your legs. Light weights — you came for the run.",
-  warm:"Already warm from the intervals.",ex:["pulldown","row","facepull","hammer","backext"],cool:"Chest stretch in a doorway, 30 s."},
-core:{title:"Core & Mobility",emoji:"🧘",sub:"Recovery day · 20 min · easy run first",why:"Wednesday is for absorbing Tuesday's work. Everything here is bodyweight (calisthenics) and slow. Leave the gym feeling better than when you came.",
-  warm:"Easy run first.",ex:["plank","sideplank","birddog","deadbug","sglbridge","calfstep","stretch","roller"],cool:"Spin bike 5 min very easy if the legs feel heavy."},
-push:{title:"Push (Chest & Shoulders)",emoji:"💪",sub:"Light upper body · 20 min · after tempo",why:"Push-ups do more for a runner than any chest machine: core, shoulders and arms together. Keep the machine work moderate.",
-  warm:"Already warm from the tempo run.",ex:["pushup","chestpress","shoulderpress","latraise","pushdown"],cool:"Shoulder rolls, doorway stretch."},
+legsA:{title:"Legs & Core A",emoji:"🦵",sub:"Monday · 45–50 min · after your run",why:"Heavy-ish leg day: quads, glutes, hamstrings and calves, then a full core block. Strong legs keep your stride long at km 8 when everyone else shortens up; the core keeps the hips from collapsing. Run first, then this.",
+  warm:"Run first (see today's run). Then 15 leg swings each way.",ex:["goblet","legpress","lunge","rdl","legext","lyinglegcurl","abductor","calf","abcrunch","kneeraise","russiantwist","plank"],cool:"5 min walk, hip-flexor and calf stretch 30 s each. 60–75 s rest between sets, move briskly between machines."},
+legsB:{title:"Legs & Core B",emoji:"🦵",sub:"Friday · 45 min · single-leg focus, lighter",why:"Friday is the single-leg day — running is a series of one-leg hops, so Bulgarian split squats and single-leg bridges are the most running-specific strength there is. Slightly lighter than Monday, so your legs are fresh for Sunday's long run.",
+  warm:"Run first. 15 leg swings each way, 10 air squats.",ex:["bulgarian","legpress","hipthrust","sglbridge","legext","legcurl","abductor","calf","legraise","bicycle","crunch","sideplank"],cool:"5 min easy walk. Quad + calf stretch. Foam roll the calves if sore."},
+pull:{title:"Pull (Back & Arms)",emoji:"🪢",sub:"Tuesday · 30 min · after intervals",why:"Posture and arm drive. A strong back keeps you upright when you're tired, and your arms set the rhythm of your legs. Moderate weights — the intervals were the main event.",
+  warm:"Already warm from the intervals. 10 arm circles each way.",ex:["pulldown","row","dbrow","facepull","reardelt","hammer","cablecurl","backext","plank"],cool:"Chest stretch in a doorway, 30 s each side."},
+core:{title:"Core & Mobility",emoji:"🧘",sub:"Wednesday · 30 min · easy run first",why:"Wednesday is for absorbing Tuesday's work. Everything here is bodyweight (calisthenics) and slow — a big core block, hips, calves, and mobility. Leave the gym feeling better than when you came.",
+  warm:"Easy run first.",ex:["plank","sideplank","birddog","deadbug","bicycle","russiantwist","legraise","sglbridge","calfstep","stretch","roller"],cool:"Spin bike 5 min very easy if the legs feel heavy."},
+push:{title:"Push (Chest & Shoulders)",emoji:"💪",sub:"Thursday · 30 min · after tempo",why:"Chest, shoulders and triceps. Push-ups first because they do the most for a runner (core + shoulders + arms together); then machines and dumbbells, moderate weight. You're building a durable upper body, not a bodybuilder's.",
+  warm:"Already warm from the tempo run. 10 arm circles each way.",ex:["pushup","chestpress","inclinepress","pecfly","shoulderpress","latraise","frontraise","pushdown","overheadext"],cool:"Shoulder rolls, doorway stretch."},
 home:{title:"Home Calisthenics",emoji:"🏠",sub:"Saturday · 25 min · no equipment",why:"Three rounds of a circuit built for runners: single-leg strength, glutes, calves, core. This is your calisthenics session — it grows with you (see Learn → Calisthenics for progressions).",
   warm:"2 min march on the spot, 10 air squats, leg swings.",ex:["airsquat","splitsquat","sglbridge","pushup","plank","sideplank","calfstep","climber","superman","wallsit"],rx:{airsquat:"15 per round",splitsquat:"10 each leg per round",sglbridge:"10 each leg per round",pushup:"10–12 per round",plank:"40 s per round",sideplank:"20 s each side per round",calfstep:"20 per round",climber:"30 s per round",superman:"12 per round",wallsit:"45 s per round"},cool:"Round 1 → rest 90 s → round 2 → rest → round 3. Finish with the stretch set and 5 min walk.",circuit:true},
-easy:{title:"Easy Run",emoji:"🏃",sub:"Treadmill 1% · conversational",run:true,icon:"treadmill",why:"The foundation. 80% of your running happens here. It builds the heart, the capillaries and the mitochondria that let you hold race pace later. If it feels too slow, it's right.",
-  how:["Speed 8.8–9.3 km/h (6:50–6:27/km). You must be able to speak full sentences.","First 3 min at 7.5 km/h to warm up.","Last 2 min: walk at 5 km/h.","Then straight to the strength session."]},
+easy:{title:"Easy Run",emoji:"🏃",sub:"Treadmill 1% · conversational",run:true,icon:"treadmill",why:"The foundation. 80% of your running happens here. It builds the heart, the capillaries and the mitochondria that let you hold race pace later. If it feels too slow, it's right. Your road run on 13 Dec showed the cost of starting fast — this is where you learn to hold back.",
+  how:["Speed 9.0–9.5 km/h (6:40–6:19/km). You must be able to speak full sentences.","First 3 min at 7.5 km/h to warm up.","Last 2 min: walk at 5 km/h.","Then straight to the strength session."]},
 int:{title:"Intervals",emoji:"⚡",sub:"Treadmill 1% · the speed session",run:true,icon:"treadmill",why:"Short, hard efforts above race pace teach your body to run fast while tired, and make race pace feel controlled. These are your Tuesdays. No talking possible during the fast parts.",
-  how:["Warm-up: 8 min at 8.5 km/h + 3 × 20 s at 11 km/h.","Work: see this week's prescription on the Plan. Recovery = slow jog/walk between reps.","Cool-down: 5 min at 7 km/h.","Hold the SAME speed for every rep. If you can't hold the last one, you started too fast."]},
-tempo:{title:"Tempo Run",emoji:"🎯",sub:"Treadmill 1% · race-pace rehearsal",run:true,icon:"treadmill",why:"Sustained running at or near goal pace (10.2 km/h). This is where sub-59 stops being a number and becomes a feeling your legs recognise. 'Comfortably hard' — a few words at a time.",
-  how:["Warm-up: 8 min at 8.5 km/h.","Work: see this week's prescription on the Plan.","Cool-down: 5 min easy.","Breathe 2 steps in, 2 out. Shoulders down. Eyes forward."]},
-long:{title:"Long Run",emoji:"🌅",sub:"Sunday · outdoors · the most important session",run:true,icon:"road",why:"Nothing else builds endurance like this. Outdoors, so your legs learn the road. Slow — slower than easy. Distance builds week by week to 10–11 km, and your race will be shorter than your longest training run. That is a powerful thing to know at the start line.",
-  how:["Start Strava before you leave. Pace 6:50–7:20/km. Walk breaks are allowed in the first 3 weeks.","Eat the 6:40 pre-run fuel; carry 2 dates from week 4.","Flat route, loop you know, early morning.","After: milk + banana within 30 min, breakfast within the hour. Sunday nap earned."]},
+  how:["<b>Warm-up:</b> 8 min at 8.5 km/h, then 3 × 20 s at 11 km/h with 40 s easy between.","<b>Main set — how to read it:</b> \"6 rounds · 2 min @ 11 → 1 min walk @ 5\" means: set the belt to 11 km/h and run 2 minutes; drop to 5 km/h and walk 1 minute; that is ONE round. Repeat until 6 rounds are done. Total main set = 18 min.","<b>Every fast rep at the SAME speed.</b> If you can't hold the last one, you started too fast — same lesson as the road.","<b>Cool-down:</b> 5 min at 7 km/h, then stretch."]},
+tempo:{title:"Tempo Run",emoji:"🎯",sub:"Treadmill 1% · race-pace rehearsal",run:true,icon:"treadmill",why:"Sustained running at or near goal pace (10.2 km/h = 5:53/km). This is where sub-59 stops being a number and becomes a feeling your legs recognise. 'Comfortably hard' — a few words at a time.",
+  how:["<b>Warm-up:</b> 8 min at 8.5 km/h.","<b>Main set:</b> see this week's prescription. \"2 × 10 min @ 10.2 · 3 min jog\" = run 10 min at 10.2 km/h, jog 3 min at 7.5 km/h, run 10 min at 10.2 again.","<b>Cool-down:</b> 5 min easy.","Breathe 2 steps in, 2 out. Shoulders down. Eyes forward."]},
+long:{title:"Long Run",emoji:"🌅",sub:"Sunday · outdoors · the most important session",run:true,icon:"road",why:"Nothing else builds endurance like this. Outdoors, so your legs learn the road. Slow — slower than easy. Distance builds week by week to 11 km, and your race will be shorter than your longest training run. That is a powerful thing to know at the start line.",
+  how:["Start Strava before you leave. <b>Pace 6:40–7:00/km for the first half.</b> If the second half is faster than the first, you did it right. (13 Dec: lap 1 at 5:39, lap 2 at 6:49 — that's the pattern we're fixing.)","Eat the 6:40 pre-run fuel; carry 2 dates from week 3.","Flat route, loop you know, early morning.","After: milk + banana within 30 min, breakfast within the hour. Sunday nap earned.","Send me the lap splits. Every Sunday."]},
 race:{title:"RACE DAY",emoji:"🏁",sub:"See the Race page",run:true,icon:"road",why:"Everything you've done lands today. Patience for 2 km, rhythm for 5, courage for 3.",how:["Open the Race page tonight and tomorrow morning.","Nothing new. Nothing fast early. Everything at km 9."]},
 shake:{title:"Shake-out",emoji:"🍃",sub:"Very easy · 15–20 min",run:true,icon:"road",why:"Keeps the legs loose before race day without costing anything.",how:["15–20 min very easy outdoors or treadmill, 4 × 20 s strides at race pace at the end.","Stretch. Rest. Feet up."]},
 rest:{title:"Rest / Walk",emoji:"🛌",sub:"Recovery is training",run:true,icon:"meditate",why:"Muscles grow and tendons repair on the days you don't load them. A 30-min walk is ideal.",how:["Walk 30 min if you like. Stretch 10 min. Sleep well.","No guilt. This day is in the plan on purpose."]},
@@ -607,29 +680,36 @@ rest:{title:"Rest / Walk",emoji:"🛌",sub:"Recovery is training",run:true,icon:
 const P=[
 {start:"2026-12-07",label:"Week 0 · Launch weekend",phase:"BASE",km:"5 km",
  d:{sat:{home:"home"},sun:{run:"long",t:"5 km easy outdoors"}}},
-{start:"2026-12-14",label:"Week 1 · Build the habit",phase:"BASE",km:"~23 km",
- d:{mon:{run:"easy",t:"25 min",gym:"legs"},tue:{run:"int",t:"6 × 2 min @ 11 km/h · 1 min walk",gym:"pull"},wed:{run:"easy",t:"25 min",gym:"core"},thu:{run:"tempo",t:"2 × 8 min @ 10.2 · 3 min jog",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legs"},sat:{home:"home"},sun:{run:"long",t:"6 km"}}},
-{start:"2026-12-21",label:"Week 2 · Add",phase:"BASE",km:"~26 km",
- d:{mon:{run:"easy",t:"30 min",gym:"legs"},tue:{run:"int",t:"6 × 3 min @ 11 km/h · 90 s jog",gym:"pull"},wed:{run:"easy",t:"25 min",gym:"core"},thu:{run:"tempo",t:"2 × 10 min @ 10.2 · 3 min jog",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legs"},sat:{home:"home"},sun:{run:"long",t:"7 km"}}},
-{start:"2026-12-28",label:"Week 3 · Add",phase:"BASE",km:"~29 km",
- d:{mon:{run:"easy",t:"35 min",gym:"legs"},tue:{run:"int",t:"5 × 4 min @ 11 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"20 min continuous @ 10.2",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legs"},sat:{home:"home"},sun:{run:"long",t:"8 km"}}},
-{start:"2027-01-04",label:"Week 4 · Absorb (easier on purpose)",phase:"ABSORB",km:"~24 km",
- d:{mon:{run:"easy",t:"30 min",gym:"legs"},tue:{run:"int",t:"6 × 2 min @ 11.5 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"25 min",gym:"core"},thu:{run:"tempo",t:"15 min @ 10.5",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legs"},sat:{home:"home"},sun:{run:"long",t:"6 km relaxed"}}},
-{start:"2027-01-11",label:"Week 5 · Peak build",phase:"BUILD",km:"~32 km",
- d:{mon:{run:"easy",t:"35 min",gym:"legs"},tue:{run:"int",t:"4 × 5 min @ 11 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"25 min @ 10.3",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legs"},sat:{home:"home"},sun:{run:"long",t:"9 km"}}},
-{start:"2027-01-18",label:"Week 6 · Peak",phase:"BUILD",km:"~35 km",
- d:{mon:{run:"easy",t:"35 min",gym:"legs"},tue:{run:"int",t:"3 × 6 min @ 11 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 15 min @ 10.5 · 3 min jog",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legs"},sat:{home:"home"},sun:{run:"long",t:"10 km — your first full distance"}}},
-{start:"2027-01-25",label:"Week 7 · Sharpen",phase:"SHARPEN",km:"~30 km",
- d:{mon:{run:"easy",t:"30 min",gym:"legs"},tue:{run:"int",t:"6 × 2 min @ 12 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"20 min @ 10.5",gym:"push"},fri:{run:"easy",t:"25 min",gym:"core"},sat:{home:"home"},sun:{run:"long",t:"8 km with last 3 km @ race pace"}}},
+{start:"2026-12-14",label:"Week 1 · Build",phase:"BASE",km:"~27 km",
+ d:{mon:{run:"easy",t:"30 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 2 min @ 11 → 1 min walk @ 5",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 8 min @ 10.2 · 3 min jog",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"7 km · second half faster than first"}}},
+{start:"2026-12-21",label:"Week 2 · Add",phase:"BASE",km:"~30 km",
+ d:{mon:{run:"easy",t:"35 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 3 min @ 11 → 90 s jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 10 min @ 10.2 · 3 min jog",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"8 km"}}},
+{start:"2026-12-28",label:"Week 3 · Add",phase:"BASE",km:"~33 km",
+ d:{mon:{run:"easy",t:"35 min",gym:"legsA"},tue:{run:"int",t:"5 rounds · 4 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"20 min continuous @ 10.2",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"9 km"}}},
+{start:"2027-01-04",label:"Week 4 · Absorb (easier on purpose)",phase:"ABSORB",km:"~26 km",
+ d:{mon:{run:"easy",t:"30 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 2 min @ 11.5 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"25 min",gym:"core"},thu:{run:"tempo",t:"15 min @ 10.5",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"7 km relaxed"}}},
+{start:"2027-01-11",label:"Week 5 · Peak build",phase:"BUILD",km:"~36 km",
+ d:{mon:{run:"easy",t:"40 min",gym:"legsA"},tue:{run:"int",t:"4 rounds · 5 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"25 min @ 10.3",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"10 km — first full distance"}}},
+{start:"2027-01-18",label:"Week 6 · Peak",phase:"BUILD",km:"~39 km",
+ d:{mon:{run:"easy",t:"40 min",gym:"legsA"},tue:{run:"int",t:"3 rounds · 6 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 15 min @ 10.5 · 3 min jog",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"11 km — longer than the race"}}},
+{start:"2027-01-25",label:"Week 7 · Sharpen",phase:"SHARPEN",km:"~31 km",
+ d:{mon:{run:"easy",t:"30 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 2 min @ 12 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"20 min @ 10.5",gym:"push"},fri:{run:"easy",t:"25 min",gym:"core"},sat:{home:"home"},sun:{run:"long",t:"8 km · last 3 km @ race pace 5:50"}}},
 {start:"2027-02-01",label:"Week 8 · Race week — Vadodara",phase:"RACE",km:"~15 km + race",
- d:{mon:{run:"easy",t:"25 min",gym:"core"},tue:{run:"int",t:"5 × 1 min @ 11 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"20 min",gym:"core"},thu:{run:"tempo",t:"8 min @ 10.2 + 4 strides",gym:null},fri:{run:"rest"},sat:{run:"shake",t:"15 min + strides"},sun:{run:"race",t:"VADODARA 10K — sub-59",race:true}}},
+ d:{mon:{run:"easy",t:"25 min",gym:"core"},tue:{run:"int",t:"5 rounds · 1 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"20 min",gym:"core"},thu:{run:"tempo",t:"8 min @ 10.2 + 4 strides",gym:null},fri:{run:"rest"},sat:{run:"shake",t:"15 min + strides"},sun:{run:"race",t:"VADODARA 10K — sub-59",race:true}}},
 {start:"2027-02-08",label:"Week 9 · Bridge",phase:"BRIDGE",km:"~22 km",
- d:{mon:{run:"rest"},tue:{run:"easy",t:"20 min",gym:"core"},wed:{run:"easy",t:"25 min",gym:"legs"},thu:{run:"tempo",t:"15 min @ 10.7",gym:"push"},fri:{run:"easy",t:"25 min",gym:"core"},sat:{home:"home"},sun:{run:"long",t:"7 km easy"}}},
+ d:{mon:{run:"rest"},tue:{run:"easy",t:"20 min",gym:"core"},wed:{run:"easy",t:"25 min",gym:"legsB"},thu:{run:"tempo",t:"15 min @ 10.7",gym:"push"},fri:{run:"easy",t:"25 min",gym:"core"},sat:{home:"home"},sun:{run:"long",t:"7 km easy"}}},
 {start:"2027-02-15",label:"Week 10 · Taper — Ahmedabad",phase:"RACE",km:"~14 km + race",
- d:{mon:{run:"easy",t:"25 min",gym:"core"},tue:{run:"int",t:"5 × 2 min @ 11.5 km/h · 2 min jog",gym:"pull"},wed:{run:"easy",t:"20 min",gym:"core"},thu:{run:"tempo",t:"8 min @ 10.5 + 4 strides",gym:null},fri:{run:"rest"},sat:{run:"easy",t:"15 min easy"},sun:{run:"shake",t:"15 min + strides"}}},
+ d:{mon:{run:"easy",t:"25 min",gym:"core"},tue:{run:"int",t:"5 rounds · 2 min @ 11.5 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"20 min",gym:"core"},thu:{run:"tempo",t:"8 min @ 10.5 + 4 strides",gym:null},fri:{run:"rest"},sat:{run:"easy",t:"15 min easy"},sun:{run:"shake",t:"15 min + strides"}}},
 {start:"2027-02-22",label:"Race 2 · Ahmedabad",phase:"RACE",km:"10 km",
  d:{mon:{run:"race",t:"AHMEDABAD 10K — 55:00",race:true},tue:{run:"rest"},wed:{run:"easy",t:"20 min, celebrate"}}},
 ];
+
+/* ===== RUN LOG (what you actually did) ===== */
+const LOG={
+"2026-12-13":{title:"5 km outdoors · 31:09 · no breaks",stats:[["Lap 1 (2.5 km)","14:07 · 5:39/km · 10.6 km/h"],["Lap 2 (2.5 km)","17:02 · 6:49/km · 8.8 km/h"],["Total","31:09 · 6:14/km · 9.6 km/h"],["10K predicted today","~65–66 min"]],
+ note:"Lap 1 was faster than sub-59 race pace (5:54). Lap 2 paid for it: 3 minutes slower. Positive split = the one thing to fix. Next Sunday: first half at 6:45, second half faster. Same total, far less suffering."},
+};
+
 const DAYS=["sun","mon","tue","wed","thu","fri","sat"],DN={mon:"Mon",tue:"Tue",wed:"Wed",thu:"Thu",fri:"Fri",sat:"Sat",sun:"Sun"};
 
 const QUOTES=[
@@ -678,7 +758,7 @@ function renderToday(){
     if(d.home){html+=block("home",S.home.sub,"airsquat")}
     html+=`</div>`;
   }
-  $("#heroSessions").innerHTML=html;
+  const lg=LOG[dateKey(viewDate)];$("#heroSessions").innerHTML=(lg?`<div class="done"><div class="dh">🏅 Done · ${lg.title}</div>${lg.stats.map(s=>`<div class="dr"><span>${s[0]}</span><b>${s[1]}</b></div>`).join("")}<p class="small" style="margin:8px 0 0">${lg.note}</p></div>`:"")+html;
   const q=QUOTES[Math.floor(now/864e5)%QUOTES.length];$("#quote").textContent=q;
   const hard=dp&&dp.day&&["int","tempo","long","race"].includes(dp.day.run);
   $("#todayFuel").innerHTML=`<h3>Fuel today</h3><p class="small"><b>6:40</b> — 2 dates + 1 banana + water${hard?" <b>+ 4 soaked almonds (hard day)</b>":""}.<br><b>9:05</b> — poha + sprouts + warm milk + nuts, within 45 min.<br><b>16:30</b> — sattu / chana / sprouts.<br>${dp&&dp.day&&dp.day.run==="long"?"<b>Carry 2 dates on the run.</b> ":""}<a href="#fuel">Full plan →</a></p>`;
@@ -692,7 +772,7 @@ $("#dayPick").addEventListener("change",e=>{if(e.target.id==="jump"&&e.target.va
 
 /* ===== WORKOUTS ===== */
 function card(id){const s=S[id];const sub=s.sub.split("·")[0];return`<div class="wcard" onclick="openW('${id}')"><div><span class="big">${s.emoji}</span><b>${s.title}</b></div><div class="m">${sub}</div></div>`}
-$("#gymGrid").innerHTML=["legs","pull","push","core"].map(card).join("");
+$("#gymGrid").innerHTML=["legsA","pull","push","legsB","core"].map(card).join("");
 $("#runGrid").innerHTML=["easy","int","tempo","long"].map(card).join("");
 $("#homeGrid").innerHTML=["home","rest"].map(card).join("");
 function thisWeekRx(id){const dp=planFor(new Date());if(!dp)return"";for(const k in dp.w.d){const d=dp.w.d[k];if(d.run===id&&d.t)return`<div class="card" style="border-color:var(--acc)"><span class="tag o">This week</span><div class="hand" style="font-size:1.4rem;margin-top:6px">${d.t}</div><div class="small mut">${dp.w.label}</div></div>`}return""}
@@ -718,7 +798,7 @@ function renderPlan(){
   P.forEach((w,i)=>{if(w.phase!==lastPhase){h+=`<div class="phase">${w.phase}</div>`;lastPhase=w.phase}
     const st=parse(w.start);const mon=new Date(st);mon.setDate(st.getDate()-((st.getDay()+6)%7));
     let dl="";for(let k=0;k<7;k++){const d=new Date(mon);d.setDate(mon.getDate()+k);const dn=DAYS[d.getDay()];const x=w.d[dn];const isT=d.getTime()===now.getTime();
-      let body="–";if(x){const parts=[];if(x.run){const short=x.run==="race"?"RACE":x.run==="easy"?"Easy "+(x.t||"").replace(" min","'"):x.run==="long"?"Long "+(x.t||"").split(" ")[0]+" km":S[x.run].title.replace(" Run","").replace("Shake-out","Shake").replace("Rest / Walk","Rest");parts.push(`<span class="r" onclick="openW('${x.run}')">${S[x.run].emoji} ${short}</span>`)}if(x.gym)parts.push(`<span onclick="openW('${x.gym}')">${S[x.gym].emoji} ${S[x.gym].title.split(" ")[0]}</span>`);if(x.home)parts.push(`<span onclick="openW('home')">🏠 Calisthenics</span>`);body=parts.join("<br>")}
+      let body="–";if(x){const parts=[];if(x.run){const short=x.run==="race"?"RACE":x.run==="easy"?"Easy "+(x.t||"").replace(" min","'"):x.run==="long"?"Long "+(x.t||"").split(" ")[0]+" km":S[x.run].title.replace(" Run","").replace("Shake-out","Shake").replace("Rest / Walk","Rest");parts.push(`<span class="r" onclick="openW('${x.run}')">${S[x.run].emoji} ${short}</span>`)}if(x.gym)parts.push(`<span onclick="openW('${x.gym}')">${S[x.gym].emoji} ${S[x.gym].title.replace(" & Core","").split(" (")[0]}</span>`);if(x.home)parts.push(`<span onclick="openW('home')">🏠 Calisthenics</span>`);body=parts.join("<br>")}
       dl+=`<div class="${x&&x.race?"race":""} ${isT?"td":""}"><b>${DN[dn]} ${d.getDate()}</b>${body}</div>`}
     const keys=["tue","thu","sun","mon","sat"].filter(k=>w.d[k]&&w.d[k].t&&["int","tempo","long","race"].includes(w.d[k].run)).map(k=>`<b>${DN[k]}</b> ${w.d[k].t}`).join(" &nbsp;·&nbsp; ");
     h+=`<div class="wk ${cur&&cur.i===i?"now":""}"><h3><span>${w.label}</span><span class="km">${w.km}</span></h3><div class="dl">${dl}</div>${keys?`<div class="small" style="margin-top:8px;color:var(--mut)">${keys}</div>`:""}</div>`});
