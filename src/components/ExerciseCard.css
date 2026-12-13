@@ -1,0 +1,63 @@
+.ex {
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 12px;
+  margin: 12px 0;
+}
+.ex svg {
+  width: 100%;
+  height: auto;
+  background: #101216;
+  border-radius: 10px;
+  padding: 6px;
+  margin: 8px 0;
+}
+.ex .exh { display: flex; gap: 10px; align-items: flex-start; }
+.ex .num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--acc);
+  color: #111;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .85rem;
+  margin-top: 2px;
+}
+.ex .nm { font-weight: 700; font-size: 1.05rem; }
+.ex .mc {
+  font-family: var(--hand);
+  color: var(--warn);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.ex .st { padding-left: 20px; margin: 8px 0; font-size: .9rem; }
+.ex .st li { margin: 4px 0; }
+.ex .watch {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: .84rem;
+  color: var(--mut);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.ex .watch:hover { color: var(--txt); border-color: var(--acc); }
+.ex .sr {
+  display: inline-block;
+  background: #3a2113;
+  color: var(--acc);
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-weight: 700;
+  font-size: .9rem;
+  margin: 4px 0;
+}
+.ex .cue { font-size: .86rem; margin: 4px 0 0; }
+.ex .cue b { color: var(--acc2); }
+.ex .cue i { color: #ff8a8a; font-style: normal; }

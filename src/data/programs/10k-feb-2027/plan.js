@@ -1,0 +1,28 @@
+// The 10-week plan. One object per Mon–Sun week, in date order; `start` must be that week's Monday.
+// d: days keyed mon…sun → {run?: run session key, t?: prescription, gym?: strength session key, home?: "home", race?: true}
+export const PLAN=[
+{start:"2026-12-07",label:"Week 0 · Launch weekend",phase:"BASE",km:"5 km",
+ d:{sat:{home:"home"},sun:{run:"long",t:"5 km easy outdoors"}}},
+{start:"2026-12-14",label:"Week 1 · Build",phase:"BASE",km:"~27 km",
+ d:{mon:{run:"easy",t:"30 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 2 min @ 11 → 1 min walk @ 5",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 8 min @ 10.2 · 3 min jog",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"7 km · second half faster than first"}}},
+{start:"2026-12-21",label:"Week 2 · Add",phase:"BASE",km:"~30 km",
+ d:{mon:{run:"easy",t:"35 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 3 min @ 11 → 90 s jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 10 min @ 10.2 · 3 min jog",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"8 km"}}},
+{start:"2026-12-28",label:"Week 3 · Add",phase:"BASE",km:"~33 km",
+ d:{mon:{run:"easy",t:"35 min",gym:"legsA"},tue:{run:"int",t:"5 rounds · 4 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"20 min continuous @ 10.2",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"9 km"}}},
+{start:"2027-01-04",label:"Week 4 · Absorb (easier on purpose)",phase:"ABSORB",km:"~26 km",
+ d:{mon:{run:"easy",t:"30 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 2 min @ 11.5 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"25 min",gym:"core"},thu:{run:"tempo",t:"15 min @ 10.5",gym:"push"},fri:{run:"easy",t:"30 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"7 km relaxed"}}},
+{start:"2027-01-11",label:"Week 5 · Peak build",phase:"BUILD",km:"~36 km",
+ d:{mon:{run:"easy",t:"40 min",gym:"legsA"},tue:{run:"int",t:"4 rounds · 5 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"25 min @ 10.3",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"10 km — first full distance"}}},
+{start:"2027-01-18",label:"Week 6 · Peak",phase:"BUILD",km:"~39 km",
+ d:{mon:{run:"easy",t:"40 min",gym:"legsA"},tue:{run:"int",t:"3 rounds · 6 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"2 × 15 min @ 10.5 · 3 min jog",gym:"push"},fri:{run:"easy",t:"35 min",gym:"legsB"},sat:{home:"home"},sun:{run:"long",t:"11 km — longer than the race"}}},
+{start:"2027-01-25",label:"Week 7 · Sharpen",phase:"SHARPEN",km:"~31 km",
+ d:{mon:{run:"easy",t:"30 min",gym:"legsA"},tue:{run:"int",t:"6 rounds · 2 min @ 12 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"30 min",gym:"core"},thu:{run:"tempo",t:"20 min @ 10.5",gym:"push"},fri:{run:"easy",t:"25 min",gym:"core"},sat:{home:"home"},sun:{run:"long",t:"8 km · last 3 km @ race pace 5:50"}}},
+{start:"2027-02-01",label:"Week 8 · Race week — Vadodara",phase:"RACE",km:"~15 km + race",
+ d:{mon:{run:"easy",t:"25 min",gym:"core"},tue:{run:"int",t:"5 rounds · 1 min @ 11 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"20 min",gym:"core"},thu:{run:"tempo",t:"8 min @ 10.2 + 4 strides",gym:null},fri:{run:"rest"},sat:{run:"shake",t:"15 min + strides"},sun:{run:"race",t:"VADODARA 10K — sub-59",race:true}}},
+{start:"2027-02-08",label:"Week 9 · Bridge",phase:"BRIDGE",km:"~22 km",
+ d:{mon:{run:"rest"},tue:{run:"easy",t:"20 min",gym:"core"},wed:{run:"easy",t:"25 min",gym:"legsB"},thu:{run:"tempo",t:"15 min @ 10.7",gym:"push"},fri:{run:"easy",t:"25 min",gym:"core"},sat:{home:"home"},sun:{run:"long",t:"7 km easy"}}},
+{start:"2027-02-15",label:"Week 10 · Taper — Ahmedabad",phase:"RACE",km:"~14 km + race",
+ d:{mon:{run:"easy",t:"25 min",gym:"core"},tue:{run:"int",t:"5 rounds · 2 min @ 11.5 → 2 min jog @ 7",gym:"pull"},wed:{run:"easy",t:"20 min",gym:"core"},thu:{run:"tempo",t:"8 min @ 10.5 + 4 strides",gym:null},fri:{run:"rest"},sat:{run:"easy",t:"15 min easy"},sun:{run:"shake",t:"15 min + strides"}}},
+{start:"2027-02-22",label:"Race 2 · Ahmedabad",phase:"RACE",km:"10 km",
+ d:{mon:{run:"race",t:"AHMEDABAD 10K — 55:00",race:true},tue:{run:"rest"},wed:{run:"easy",t:"20 min, celebrate"}}},
+];

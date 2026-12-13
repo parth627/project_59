@@ -1,0 +1,29 @@
+.sk { color: #eef0f4; }
+.sk line, .sk circle, .sk polyline, .sk rect, .sk path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sk .hd { fill: #eef0f4; stroke: none; }              /* head */
+.sk .eq { stroke: var(--acc); stroke-width: 3; }      /* equipment */
+.sk rect.eq, .sk circle.eq { fill: rgba(255, 107, 26, .25); }
+.sk .fl { stroke: #4a515e; stroke-width: 2; }         /* floor */
+.sk .ar { stroke: var(--acc2); stroke-width: 2.5; }   /* arrow */
+.sk .lb {                                             /* caption */
+  fill: var(--mut);
+  font: 600 8px Inter, sans-serif;
+  letter-spacing: .1em;
+  text-anchor: middle;
+  stroke: none;
+}
+
+/* Large, centred drawing at the top of a run's detail view */
+.sk.sk-hero {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 8px auto;
+}

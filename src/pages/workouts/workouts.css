@@ -1,0 +1,27 @@
+.wgroup { margin-top: 18px; }
+.wgroup:first-of-type { margin-top: 14px; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.wcard {
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 12px;
+  cursor: pointer;
+  min-height: 118px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.wcard:hover { border-color: var(--acc); }
+.wcard .big { font-size: 1.6rem; }
+.wcard b { display: block; margin-top: 6px; }
+.wcard .m { color: var(--mut); font-size: .82rem; }
+
+.back {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--mut);
+  cursor: pointer;
+  text-decoration: none;
+}

@@ -1,0 +1,35 @@
+/* Accordion */
+.acc-list details {
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin: 8px 0;
+}
+.acc-list summary {
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+.acc-list summary::after { content: "+"; color: var(--acc); font-weight: 800; }
+.acc-list details[open] summary::after { content: "–"; }
+
+/* Machine → muscle map */
+.mm { display: grid; grid-template-columns: 1fr; gap: 6px; }
+.mm div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  background: var(--surf2);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: .88rem;
+}
+.mm div b {
+  color: var(--warn);
+  font-family: var(--hand);
+  font-size: 1.05rem;
+  font-weight: 400;
+}

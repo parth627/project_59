@@ -1,0 +1,112 @@
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.brand { font-family: var(--hand); font-size: 1.5rem; color: var(--acc); }
+
+/* Race countdown */
+.count { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.count .c {
+  background: linear-gradient(160deg, #23170f, #171a20);
+  border: 1px solid #3a2a1c;
+  border-radius: var(--r);
+  padding: 14px;
+}
+.count .n { font-size: 2.6rem; font-weight: 800; color: var(--acc); line-height: 1; }
+
+.hero {
+  background: linear-gradient(170deg, #1b1f28, #12151a);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 20px 18px;
+  margin: 12px 0;
+}
+.hero .date {
+  font-size: .8rem;
+  color: var(--mut);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.quote {
+  font-family: var(--hand);
+  font-size: 1.35rem;
+  line-height: 1.3;
+  color: var(--warn);
+  padding: 14px 16px;
+  border-left: 3px solid var(--acc);
+  background: #15171c;
+  border-radius: 0 14px 14px 0;
+}
+
+/* Day picker */
+.pick { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+.pick button {
+  background: var(--surf2);
+  color: var(--txt);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: .82rem;
+  cursor: pointer;
+}
+.pick button.on { border-color: var(--acc); color: var(--acc); }
+.pick input {
+  background: var(--surf2);
+  color: var(--txt);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font: inherit;
+  font-size: .82rem;
+  color-scheme: dark;
+}
+
+/* The day's sessions */
+.tday { margin-top: 12px; }
+.tday details {
+  background: var(--surf2);
+  border-radius: 14px;
+  padding: 10px 12px;
+  margin-top: 10px;
+}
+.tday summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.tday summary svg {
+  width: 110px;
+  height: 48px;
+  flex: none;
+  background: #101216;
+  border-radius: 8px;
+}
+.tday summary .t { font-weight: 700; }
+.tday summary .d { color: var(--mut); font-size: .88rem; }
+.tday summary::after { content: "▾"; margin-left: auto; color: var(--acc); }
+.tday details[open] summary::after { content: "▴"; }
+.tday .ex { background: #14171c; }
+
+/* Logged run */
+.done {
+  background: #13332a;
+  border: 1px solid #1f5c45;
+  border-radius: 14px;
+  padding: 12px;
+  margin-top: 12px;
+}
+.done .dh { font-weight: 800; color: var(--acc2); margin-bottom: 6px; }
+.done .dr {
+  display: flex;
+  justify-content: space-between;
+  font-size: .88rem;
+  padding: 3px 0;
+  border-bottom: 1px dashed #1f5c45;
+}
+.done .dr b { color: var(--txt); font-variant-numeric: tabular-nums; }
+.done p { margin: 8px 0 0; }

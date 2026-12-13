@@ -1,0 +1,14 @@
+.session-why p { margin: 4px 0 0; }
+
+.card.rx { border-color: var(--acc); }
+.rx .hand { font-size: 1.4rem; margin-top: 6px; }
+
+/* Step list on a tinted panel */
+.steps {
+  background: var(--surf2);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 8px 0;
+}
+.steps div { padding: 4px 0; border-bottom: 1px dashed var(--line); }
+.steps div:last-child { border: 0; }

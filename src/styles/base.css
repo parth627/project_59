@@ -1,0 +1,56 @@
+/* Element defaults. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--txt);
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  margin: 0 0 .4em;
+  line-height: 1.15;
+  letter-spacing: -.01em;
+}
+h1 { font-size: 1.9rem; font-weight: 800; }
+h2 { font-size: 1.35rem; font-weight: 800; }
+h3 { font-size: 1.05rem; font-weight: 600; }
+
+p { margin: .3em 0 .8em; }
+a { color: var(--acc2); }
+
+ul { padding-left: 18px; margin: .3em 0 .8em; }
+li { margin: 3px 0; }
+
+table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+td, th {
+  padding: 6px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  color: var(--mut);
+  font-weight: 600;
+  font-size: .76rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+/* Numeric cell */
+td.n {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--acc2);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

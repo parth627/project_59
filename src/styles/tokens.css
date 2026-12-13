@@ -1,0 +1,14 @@
+/* Design tokens — change the whole look from here. */
+:root {
+  --bg: #0e1013;
+  --surf: #171a20;
+  --surf2: #1f232b;
+  --line: #2b3039;
+  --txt: #f3f4f6;
+  --mut: #9aa1ad;
+  --acc: #ff6b1a;
+  --acc2: #3ddc97;
+  --warn: #ffd166;
+  --hand: 'Patrick Hand', cursive;
+  --r: 16px;
+}

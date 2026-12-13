@@ -1,0 +1,30 @@
+/* Km splits grid */
+.split {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin: 8px 0;
+}
+.split div {
+  background: var(--surf2);
+  border-radius: 10px;
+  padding: 8px 4px;
+  text-align: center;
+  font-size: .8rem;
+}
+.split div b {
+  display: block;
+  color: var(--acc2);
+  font-size: .95rem;
+  font-variant-numeric: tabular-nums;
+}
+.split div i { font-style: normal; color: var(--mut); font-size: .68rem; }
+
+/* Checklist */
+.chk label {
+  display: block;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--line);
+  cursor: pointer;
+}
+.chk input { margin-right: 10px; accent-color: var(--acc); }

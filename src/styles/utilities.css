@@ -1,0 +1,63 @@
+/* Layout and shared building blocks. */
+
+/* One page per nav tab; only the current one is shown. */
+.page {
+  display: none;
+  padding: 18px 16px 110px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.page.on { display: block; }
+
+.mut { color: var(--mut); }
+.acc { color: var(--acc); }
+.small { font-size: .86rem; }
+/* Handwritten accent text */
+.hand {
+  font-family: var(--hand);
+  font-size: 1.25rem;
+  color: var(--warn);
+}
+
+.card {
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 16px;
+  margin: 12px 0;
+}
+
+/* Pill label. Variants: .o orange, .g green, .y yellow */
+.tag {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--surf2);
+  color: var(--mut);
+  margin-right: 6px;
+}
+.tag.o { background: #3a2113; color: var(--acc); }
+.tag.g { background: #13332a; color: var(--acc2); }
+.tag.y { background: #3a3213; color: var(--warn); }
+
+.btn {
+  display: inline-block;
+  background: var(--acc);
+  color: #111;
+  font-weight: 700;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--txt);
+  border: 1px solid var(--line);
+}

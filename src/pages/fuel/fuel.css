@@ -1,0 +1,9 @@
+.fuel-note { margin-top: 8px; }
+
+/* Lean on / avoid columns */
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.yes, .no { border-radius: 14px; padding: 12px; }
+.yes { background: #102a21; border: 1px solid #1f5c45; }
+.no { background: #2e1414; border: 1px solid #6b2626; }
+.yes h3 { color: var(--acc2); }
+.no h3 { color: #ff8a8a; }
