@@ -2,7 +2,7 @@ import React from "react";
 import { APP } from "../../config";
 import { ACTIVE_PROGRAM } from "../../data/programs";
 import { LOG } from "../../data/logs";
-import { SHORT_DATE, dateKey, formatDate, isSameDay } from "../../lib/dates";
+import { SHORT_DATE, dateKey, dayKeyOf, formatDate, isSameDay } from "../../lib/dates";
 import { dayPlan, quoteFor } from "../../lib/plan";
 import { useToday } from "../../app/TodayContext";
 import { focusLine, weekLine } from "./focus";
@@ -12,6 +12,7 @@ import DayPicker from "./DayPicker";
 import LoggedRun from "./LoggedRun";
 import DaySessions from "./DaySessions";
 import FuelToday from "./FuelToday";
+import AsanaCard from "./AsanaCard";
 import "./today.css";
 
 export default function TodayPage() {
@@ -42,6 +43,7 @@ export default function TodayPage() {
         <LoggedRun entry={LOG[dateKey(view)]} />
         {day && <DaySessions key={renderId} day={day} />}
       </div>
+      {day && <AsanaCard id={ACTIVE_PROGRAM.asanaByDay[dayKeyOf(view)]} />}
       <div className="quote">{quoteFor(today)}</div>
       <FuelToday day={day} />
       <div className="card">

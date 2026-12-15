@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { EXERCISES } from "../src/data/library/exercises";
 import { SESSIONS } from "../src/data/library/sessions";
 import { ILLUSTRATIONS } from "../src/data/library/illustrations";
+import { ASANAS, ASANA_WEEK } from "../src/data/library/yoga";
 import { ACTIVE_PROGRAM } from "../src/data/programs";
 import { LOG } from "../src/data/logs";
 import { WORKOUT_GROUPS } from "../src/pages/workouts/groups";
@@ -23,6 +24,23 @@ describe("exercise library", () => {
     for (const field of ["name", "machine", "icon", "sets", "muscle", "feel", "mistake"]) expect(e[field], field).toBeTruthy();
     expect(e.steps.length).toBeGreaterThan(0);
     expect(ILLUSTRATIONS, `icon "${e.icon}"`).toHaveProperty(e.icon);
+  });
+});
+
+describe("yoga library", () => {
+  it("every asana has a drawing and complete text", () => {
+    for (const [id, a] of Object.entries(ASANAS)) {
+      expect(ILLUSTRATIONS[a.icon], `${id} → ${a.icon}`).toBeTruthy();
+      for (const f of ["name", "english", "hold", "targets", "why", "feel", "mistake", "where"]) expect(a[f], `${id}.${f}`).toBeTruthy();
+      expect(a.steps.length, id).toBeGreaterThanOrEqual(3);
+    }
+  });
+  it("the program maps all seven weekdays to a known asana, each used once", () => {
+    const week = ACTIVE_PROGRAM.asanaByDay;
+    expect(week).toBe(ASANA_WEEK);
+    expect(Object.keys(week).sort()).toEqual([...DAY_KEYS].sort());
+    for (const k of DAY_KEYS) expect(ASANAS[week[k]], k).toBeTruthy();
+    expect(new Set(Object.values(week)).size).toBe(7);
   });
 });
 

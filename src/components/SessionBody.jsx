@@ -40,7 +40,7 @@ function StrengthBody({ session }) {
     <>
       <div className="steps"><div><b>Warm-up:</b>{" " + session.warm}</div></div>
       {session.circuit && (
-        <p className="small acc"><b>Circuit = one round is all 10 exercises done once each, back to back (no rest between them). Then rest 90 s. Do 3 rounds. So plank is 40 s × 3 rounds = 2 minutes of plank in total, spread across the session.</b></p>
+        <p className="small acc"><b>{`Circuit = one round is all ${session.ex.length} exercises done once each, back to back (no rest between them). Then rest 90 s. Do 3 rounds. So plank is 40 s × 3 rounds = 2 minutes of plank in total, spread across the session.`}</b></p>
       )}
       {session.ex.map((key, i) => <ExerciseCard key={key + "-" + i} id={key} number={i + 1} sets={session.rx && session.rx[key]} />)}
       <div className="steps"><div><b>Finish:</b>{" " + session.cool}</div></div>

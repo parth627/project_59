@@ -43,6 +43,7 @@ src/
       exercises.js             exercise library (machine, sets, steps, cues)
       illustrations.js         stick-figure poses for the drawings
       sessions.js              gym days, home circuit, run types
+      yoga.js                  asana library + default asana per weekday
     programs/                  one folder per training block
       index.js                 ACTIVE_PROGRAM — which block the app shows
       10k-feb-2027/            plan.js (week by week), quotes.js, index.js (races, calendar)
@@ -61,6 +62,7 @@ tests/                         Vitest: lib functions + data integrity
 | Log a run | Add an entry to `src/data/logs/<year>.js`. For a new year, create `2027.js` (same shape as `2026.js`); it is picked up automatically. |
 | Change a planned day | `src/data/programs/10k-feb-2027/plan.js` (`run`, `t` = prescription, `gym`, `home`) |
 | Add an exercise | Add it to `src/data/library/exercises.js`, plus a drawing in `illustrations.js` if needed, then add its key to a session's `ex` list in `sessions.js` |
+| Change the asana of the day | Add or edit a pose in `src/data/library/yoga.js`; which weekday shows which pose is `ASANA_WEEK` there, wired in through the program's `asanaByDay` |
 | Add a session to the Workouts page | `src/pages/workouts/groups.js` |
 | Countdown races, date-picker range | `src/data/programs/10k-feb-2027/index.js` (the Race page's headings, goals and splits are in `src/pages/race/RacePage.jsx`) |
 | Start the next training block | See below |
