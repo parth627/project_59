@@ -7,5 +7,7 @@ export default {
  note:"9.5 is the very top of the easy range, and holding it for 18 minutes is why the last 7 slipped — Sunday's fast-start pattern in miniature. Next easy day: 9.0 km/h for the whole run, hands off the rails. If 9.0 still feels easy at minute 25, that is the point."},
 "2026-12-15":{title:"Intervals · 6 × 2 min @ 11 · all rounds done",stats:[["Main set","6 rounds · 2 min @ 11 km/h (5:27/km)"],["Recoveries","6 × 1 min walk @ 6 km/h (plan said 5)"],["Fast running","12 min ≈ 2.2 km at faster than race pace"],["Main set total","18 min"]],
  note:"Every rep at the same speed — exactly the skill race day needs. Walking at 6 instead of 5 is fine; the recoveries were just a little harder. Next Tuesday steps up: 3-minute reps with a 90 s jog at 7."},
+"2026-12-16":{title:"Easy run · 23 of 30 min · ≈ 3.3 km",stats:[["Warm-up","3 min @ 7.5 km/h"],["Steady","18 min straight @ 9.3 km/h (min 3–21) · 6:27/km"],["Walk","2 min @ 5 km/h (min 21–23)"],["Total","23 min · ≈ 3.3 km (≈ 3.2 km running)"]],
+ note:"Third run in a row that fades around minute 21 — the speed is right at the top of easy, and the time on feet is what's missing. Next easy day (Fri): start at 9.0, and the moment it starts to fade drop to 8.5 instead of stopping. Finishing 30 minutes slower builds more than 21 fast ones. Hands off the rails."},
 };
 
